@@ -31,7 +31,7 @@ export const weddingConfig = {
       firstName: 'Sufiyan',
       fullName: 'Sufiyan',
       role: 'The Groom',
-      parentLine: 'Son of Mrs. & Mrs. Mohammad Toufiq',
+      parentLine: 'Son of Mrs. & Mr. Mohammad Toufiq',
       bio: 'Guided by faith, gratitude, and love, we humbly request your duas and presence as two hearts unite in Nikah.',
       photo: {
         src: './photos/sufiyan.jpg',
