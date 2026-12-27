@@ -419,7 +419,7 @@ export default function App() {
               <p className="sec-eyebrow">The Couple</p>
               <h2 className="sec-title">Bride &amp; Groom</h2>
               <p className="sec-subtitle">
-                Replace the labelled portrait frames with your cherished photographs
+                Two souls united by faith, love, and the blessings of our families
               </p>
             </div>
 
